@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Elliptical wildfire scenarios for the Sioux Falls and Anaheim road networks"
+authors:
+  - family-names: Panahi
+    given-names: Shirin
+    affiliation: Colorado State University
+  - family-names: Jana
+    given-names: Debasish
+    affiliation: Colorado State University
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/djdebasish93/wildfire-network-tipping"
+# TODO: add 'doi:' (Zenodo) after the first release, and a 'preferred-citation:' block for the paper.
