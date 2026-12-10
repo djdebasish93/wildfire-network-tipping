@@ -2,7 +2,11 @@
 
 Wildfire scenario generator used in *Progressive hazards can tip dynamical networks under steady
 demand* by Shirin Panahi and Debasish Jana (Colorado State University).
-<!-- TODO: add journal reference and DOI once published; add Zenodo DOI badge. -->
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25064642.svg)](https://doi.org/10.5281/zenodo.25064642)
+
+Code: doi:10.5281/zenodo.25064642 · Data: doi:10.5281/zenodo.25064710
+<!-- TODO: add the journal reference once the paper is published. -->
 
 Each scenario starts from an undamaged road network. A point ignition grows as an ellipse
 aligned with the wind, and every five minutes the script records how much of each road
@@ -64,7 +68,8 @@ with `--help` for the full list.
 | `<scenario>_progression.png` | Snapshots of the fire over the network (unless `--no-plots`). |
 
 With the default settings the scripts reproduce the paper's scenario files exactly. The paper's
-scenario files are archived on Zenodo <!-- TODO: data DOI -->.
+scenario files are archived on Zenodo, doi:10.5281/zenodo.25064710
+(https://doi.org/10.5281/zenodo.25064710).
 
 ## Data sources
 
